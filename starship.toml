@@ -1,0 +1,52 @@
+add_newline = false
+
+format = """[](fg:#E6E6FA)[  ](bg:#E6E6FA fg:#000000)$username[󰇝](bg:#E6E6FA fg:#000000)$directory$git_branch$git_status$fill[󰇝](bg:#E6E6FA fg:#000000)$hostname[](fg:#E6E6FA)
+$character"""
+
+[username]
+style_user = "fg:#000000 bg:#E6E6FA"
+style_root = "bold fg:#000000 bg:#E6E6FA"
+format = "[$user ]($style)"
+disabled = false
+show_always = true
+
+[fill]
+symbol = " "
+style = "bg:#E6E6FA"
+
+[hostname]
+ssh_only = false
+format = '[ $hostname   ]($style)'
+disabled = false
+style = "fg:#000000 bg:#E6E6FA"
+
+[directory]
+style = "fg:#000000 bg:#E6E6FA"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = " 󰈙 "
+"Downloads" = "   "
+"Music" = "  "
+"Pictures" = "   "
+
+[git_branch]
+symbol = ""
+style = "bg:#000000"
+format = '[[ $symbol $branch ](fg:#E6E6FA)]($style)'
+
+[git_status]
+style = "bg:#000000"
+format = '[[($all_status$ahead_behind )](fg:#E6E6FA)]($style)'
+
+[time]
+disabled = true
+time_format = "%R"
+style = "bg:#000000"
+format = '[[ $time ](fg:#000000 bg:#E6E6FA)]($style)'
+
+[character]
+success_symbol = "[](bold #E6E6FA) "
+error_symbol = "[](bold #E6E6FA) "
