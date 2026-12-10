@@ -1,6 +1,6 @@
 add_newline = false
 
-format = """[](fg:#E6E6FA)[  ](bg:#E6E6FA fg:#000000)$username[󰇝](bg:#E6E6FA fg:#000000)$directory$git_branch$git_status$fill[󰇝](bg:#E6E6FA fg:#000000)$hostname[](fg:#E6E6FA)
+format = """[](fg:#E6E6FA)[ ](bg:#E6E6FA fg:#000000)$username[󰇝](bg:#E6E6FA fg:#000000)$directory$git_branch$git_status$fill[󰇝](bg:#E6E6FA fg:#000000)$hostname[](fg:#E6E6FA)
 $character"""
 
 [username]
@@ -16,7 +16,7 @@ style = "bg:#E6E6FA"
 
 [hostname]
 ssh_only = false
-format = '[ $hostname   ]($style)'
+format = '[ $hostname  ]($style)'
 disabled = false
 style = "fg:#000000 bg:#E6E6FA"
 
@@ -48,5 +48,6 @@ style = "bg:#000000"
 format = '[[ $time ](fg:#000000 bg:#E6E6FA)]($style)'
 
 [character]
-success_symbol = "[](bold #E6E6FA) "
-error_symbol = "[](bold #E6E6FA) "
+success_symbol = "[](bold #E6E6FA) "
+error_symbol = "[](bold #E6E6FA) "
+
